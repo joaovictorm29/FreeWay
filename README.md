@@ -1,2 +1,2 @@
 # FreeWay
-Protótipo do jogo freeway no GDScript
+Protótipo do jogo FreeWay desenvolvido na disciplina de experimentação de prótotipos no Godot.
